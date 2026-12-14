@@ -1,6 +1,6 @@
 # Velvet Maids
 
-Velvet Maids maid service website, built in Claude (chat: "Website HTML test for GitHub").
+Velvet Maids maid service website.
 
 ## Files
 
